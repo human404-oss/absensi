@@ -1,0 +1,10 @@
+{
+  "name": "gwf-absensi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal absensi Grand West Familia 1% MC - Satu Cerita",
+  "scripts": {
+    "dev": "node dev-server.js"
+  },
+  "engines": { "node": ">=18" }
+}
